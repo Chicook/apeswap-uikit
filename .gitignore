@@ -21,8 +21,6 @@ yarn-error.log*
 
 #VSCode Files
 # vs code
-.vscode/launch.json
-.vscode/settings.json
 
 #Webstorm
 .idea/
@@ -33,3 +31,4 @@ yarn-error.log*
 
 # NPM CONFIG
 .npmrc 
+config.bat
